@@ -1,0 +1,175 @@
+{
+  "_help": "Edit projects and On the boards here. Images can be a path in the images folder (e.g. images/projects/sandhill-house/01.jpg) or a full web address. The build resizes, renames and writes alt text automatically. Leave alt empty to have it written for you.",
+  "brand": "Max Warren Architect",
+  "about": {
+    "photo": {
+      "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/26a68ab4-46a2-478f-b2a4-944e8cb40d5d/make_it_raw_day_1_at_home_04.03.23_large_41.JPG",
+      "alt": "Max Warren at home"
+    }
+  },
+  "projects": [
+    {
+      "slug": "sandhill-house",
+      "title": "Sandhill House",
+      "jobType": "New build",
+      "location": "Waikuku Beach",
+      "completion": "2020",
+      "text": [
+        "An affordable, space-efficient timber beach house, and home to Max and his family.",
+        "An open plan and careful use of natural light make a compact footprint feel generous. Cost-effective materials and sustainable choices keep it honest, and the plan is ready to adapt as the family's needs change."
+      ],
+      "details": [
+        {
+          "label": "Awards",
+          "lines": [
+            {
+              "text": "NZIA Canterbury Architecture Award 2023",
+              "url": "https://www.nzia.co.nz/awards/local/award-detail/10823"
+            },
+            {
+              "text": "Resene Colour Award 2023"
+            }
+          ]
+        }
+      ],
+      "press": [
+        {
+          "title": "Epitome of a modern beach house",
+          "outlet": "Stuff",
+          "url": "https://www.stuff.co.nz/life-style/homed/latest/131998142/epitome-of-a-modern-beach-house-catches-eye-of-awards-jury"
+        },
+        {
+          "title": "Move on up",
+          "outlet": "North Canterbury",
+          "url": "https://northcanterbury.co.nz/stories/julia-warren-the-perfect-place/"
+        },
+        {
+          "title": "A home like a holiday",
+          "outlet": "Essence Magazine",
+          "url": "https://essencemagazine.co.nz/stories/home-like-holiday"
+        }
+      ],
+      "cover": {
+        "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/1739300770590-FC17NKN5QKTLF531M8DD/Sandhill%2BHouse_North%2BElevation_Christopher%2BCollie_1.jpg",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/2bd9dba6-471a-405f-bb9c-248089346dfc/Sandhill+House_Living+and+Hall_Christopher+Collie_4.jpg",
+          "alt": "Living and hall"
+        },
+        {
+          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/5435e18d-4779-4ef8-99b7-4a0dc1377d11/Sandhill+House_Loft+Detail_Christopher+Collie_9.jpg",
+          "alt": "Loft detail"
+        },
+        {
+          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/4f9d0656-21fe-4223-93ad-63891b79288a/Sandhill+House_South+Elevation+Detail_Christopher+Collie_5.jpg",
+          "alt": "South elevation detail"
+        },
+        {
+          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/1ff5f16a-ea86-43ba-b151-76212375512d/Sandhill+House_West+Detail_Christopher+Collie_7.jpg",
+          "alt": "West detail"
+        },
+        {
+          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/2351c7a7-fce8-4fdd-8d23-fab27cd38b2f/KSP_2609.jpg",
+          "alt": "Interior"
+        },
+        {
+          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/8049fdc9-f1e6-4b3e-996b-8e4e49c35f22/KSP_2683.jpg",
+          "alt": "Interior"
+        }
+      ]
+    },
+    {
+      "slug": "cygnet-street",
+      "title": "Cygnet Street",
+      "jobType": "New build",
+      "location": "",
+      "completion": "2022",
+      "text": [
+        "A compact four-bedroom, two-level beach house on a 90 m² footprint, for an active young family of five."
+      ],
+      "details": [
+        {
+          "label": "Footprint",
+          "lines": [
+            {
+              "text": "90 m²"
+            }
+          ]
+        },
+        {
+          "label": "Bedrooms",
+          "lines": [
+            {
+              "text": "Four, over two levels"
+            }
+          ]
+        }
+      ],
+      "press": [],
+      "cover": {
+        "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/f7fd28b0-50d9-47bb-ac31-c33624a00d38/250401_ARCH_MWA_47Cygnet_0001.jpg",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/a503b519-38d2-43b5-8b2c-6b28e30dd267/250401_ARCH_MWA_47Cygnet_0002-Edit.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/2ab363da-e1ee-4e1f-9e51-a21ea9563965/250401_ARCH_MWA_47Cygnet_0003.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/790184d3-319b-4fcb-a900-a3b432d9cf9c/250401_ARCH_MWA_47Cygnet_0005-Edit.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/7bd0d044-30d6-45b2-aa00-00773780da93/250401_ARCH_MWA_47Cygnet_0007-Edit.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/f74c506b-ad25-4453-a667-77cd9917f71e/250401_ARCH_MWA_47Cygnet_0010.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/c604639f-5080-4772-b7c8-4a73a5c529e7/250401_ARCH_MWA_47Cygnet_0012.jpg",
+          "alt": ""
+        }
+      ]
+    }
+  ],
+  "onTheBoards": [
+    {
+      "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/1789693718074-M3M7YX3WQFCMX75ID4DS/image-asset.jpeg",
+      "project": "Kōtuku",
+      "caption": "under construction"
+    },
+    {
+      "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/1793240891515-W9FGF0ZR8DU2E74XCPPN/image-asset.jpeg",
+      "project": "Kōtuku",
+      "caption": "hanging stair"
+    },
+    {
+      "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/1789693715902-33OL27ARK4BTDSID0PU7/image-asset.jpeg",
+      "project": "Kōtuku",
+      "caption": "interiors"
+    },
+    {
+      "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/1791260650937-KT9Z7HNRF2J9A1PDPBAS/image-asset.jpeg",
+      "project": "Out west",
+      "caption": "with dwell.punakaiki and JC Construction"
+    },
+    {
+      "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/1789693714592-9EFANP2B0DRNZWSVFU0H/image-asset.jpeg",
+      "project": "Northern dwelling",
+      "caption": "with dwell.punakaiki and JC Construction"
+    },
+    {
+      "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/1789693716909-EMN6UUNALMRK9JR4XOZX/image-asset.jpeg",
+      "project": "Little Blue Barn",
+      "caption": "extension in Governors Bay"
+    }
+  ]
+}

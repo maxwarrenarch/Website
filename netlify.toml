@@ -1,0 +1,7 @@
+# Netlify reads this file on every publish.
+[build]
+  command = "npm run build"   # resizes photos and builds the page from content.json
+  publish = "dist"            # the finished site
+
+[build.environment]
+  NODE_VERSION = "22"
