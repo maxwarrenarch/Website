@@ -1,5 +1,5 @@
 {
-  "_help": "Edit projects and On the boards here. Images can be a path in the images folder (e.g. images/projects/sandhill-house/01.jpg) or a full web address. The build resizes, renames and writes alt text automatically. Leave alt empty to have it written for you.",
+  "_help": "Edit projects and On the boards here. 'src' is a photo in the images folder. Leave 'alt' empty and it is written for you from the project name, job type and location. On the boards: newest first; 'project' and 'caption' are optional and improve the alt text.",
   "brand": "Max Warren Architect",
   "about": {
     "photo": {
@@ -50,33 +50,57 @@
         }
       ],
       "cover": {
-        "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/1739300770590-FC17NKN5QKTLF531M8DD/Sandhill%2BHouse_North%2BElevation_Christopher%2BCollie_1.jpg",
+        "src": "images/projects/sandhill-house/cover.jpg",
         "alt": ""
       },
       "gallery": [
         {
-          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/2bd9dba6-471a-405f-bb9c-248089346dfc/Sandhill+House_Living+and+Hall_Christopher+Collie_4.jpg",
-          "alt": "Living and hall"
+          "src": "images/projects/sandhill-house/01.jpg",
+          "alt": ""
         },
         {
-          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/5435e18d-4779-4ef8-99b7-4a0dc1377d11/Sandhill+House_Loft+Detail_Christopher+Collie_9.jpg",
-          "alt": "Loft detail"
+          "src": "images/projects/sandhill-house/02.jpg",
+          "alt": ""
         },
         {
-          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/4f9d0656-21fe-4223-93ad-63891b79288a/Sandhill+House_South+Elevation+Detail_Christopher+Collie_5.jpg",
-          "alt": "South elevation detail"
+          "src": "images/projects/sandhill-house/03.jpg",
+          "alt": ""
         },
         {
-          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/1ff5f16a-ea86-43ba-b151-76212375512d/Sandhill+House_West+Detail_Christopher+Collie_7.jpg",
-          "alt": "West detail"
+          "src": "images/projects/sandhill-house/04.jpg",
+          "alt": ""
         },
         {
-          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/2351c7a7-fce8-4fdd-8d23-fab27cd38b2f/KSP_2609.jpg",
-          "alt": "Interior"
+          "src": "images/projects/sandhill-house/05.jpg",
+          "alt": ""
         },
         {
-          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/8049fdc9-f1e6-4b3e-996b-8e4e49c35f22/KSP_2683.jpg",
-          "alt": "Interior"
+          "src": "images/projects/sandhill-house/06.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/07.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/08.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/09.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/10.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/11.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/12.jpg",
+          "alt": ""
         }
       ]
     },
@@ -109,32 +133,40 @@
       ],
       "press": [],
       "cover": {
-        "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/f7fd28b0-50d9-47bb-ac31-c33624a00d38/250401_ARCH_MWA_47Cygnet_0001.jpg",
+        "src": "images/projects/cygnet-street/02.jpg",
         "alt": ""
       },
       "gallery": [
         {
-          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/a503b519-38d2-43b5-8b2c-6b28e30dd267/250401_ARCH_MWA_47Cygnet_0002-Edit.jpg",
+          "src": "images/projects/cygnet-street/01.jpg",
           "alt": ""
         },
         {
-          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/2ab363da-e1ee-4e1f-9e51-a21ea9563965/250401_ARCH_MWA_47Cygnet_0003.jpg",
+          "src": "images/projects/cygnet-street/02.jpg",
           "alt": ""
         },
         {
-          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/790184d3-319b-4fcb-a900-a3b432d9cf9c/250401_ARCH_MWA_47Cygnet_0005-Edit.jpg",
+          "src": "images/projects/cygnet-street/03.jpg",
           "alt": ""
         },
         {
-          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/7bd0d044-30d6-45b2-aa00-00773780da93/250401_ARCH_MWA_47Cygnet_0007-Edit.jpg",
+          "src": "images/projects/cygnet-street/04.jpg",
           "alt": ""
         },
         {
-          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/f74c506b-ad25-4453-a667-77cd9917f71e/250401_ARCH_MWA_47Cygnet_0010.jpg",
+          "src": "images/projects/cygnet-street/05.jpg",
           "alt": ""
         },
         {
-          "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/c604639f-5080-4772-b7c8-4a73a5c529e7/250401_ARCH_MWA_47Cygnet_0012.jpg",
+          "src": "images/projects/cygnet-street/06.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/cygnet-street/07.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/cygnet-street/08.jpg",
           "alt": ""
         }
       ]
@@ -142,34 +174,76 @@
   ],
   "onTheBoards": [
     {
-      "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/1789693718074-M3M7YX3WQFCMX75ID4DS/image-asset.jpeg",
-      "project": "Kōtuku",
-      "caption": "under construction"
+      "src": "images/on-the-boards/01.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
     },
     {
-      "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/1793240891515-W9FGF0ZR8DU2E74XCPPN/image-asset.jpeg",
-      "project": "Kōtuku",
-      "caption": "hanging stair"
+      "src": "images/on-the-boards/02.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
     },
     {
-      "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/1789693715902-33OL27ARK4BTDSID0PU7/image-asset.jpeg",
-      "project": "Kōtuku",
-      "caption": "interiors"
+      "src": "images/on-the-boards/03.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
     },
     {
-      "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/1791260650937-KT9Z7HNRF2J9A1PDPBAS/image-asset.jpeg",
-      "project": "Out west",
-      "caption": "with dwell.punakaiki and JC Construction"
+      "src": "images/on-the-boards/04.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
     },
     {
-      "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/1789693714592-9EFANP2B0DRNZWSVFU0H/image-asset.jpeg",
-      "project": "Northern dwelling",
-      "caption": "with dwell.punakaiki and JC Construction"
+      "src": "images/on-the-boards/05.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
     },
     {
-      "src": "https://images.squarespace-cdn.com/content/v1/651a0e2fd1ad37795e7cb540/1789693716909-EMN6UUNALMRK9JR4XOZX/image-asset.jpeg",
-      "project": "Little Blue Barn",
-      "caption": "extension in Governors Bay"
+      "src": "images/on-the-boards/06.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/07.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/08.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/09.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/10.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/11.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/12.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
     }
   ]
 }

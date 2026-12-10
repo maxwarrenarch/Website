@@ -60,11 +60,11 @@ async function picture(src, name, alt, sizes, { lazy = true, share = false } = {
   const files = [];
   for (const w of widths) {
     const file = `${name}-${w}.webp`;
-    await base.clone().resize({ width: w, withoutEnlargement: true }).webp({ quality: QUALITY }).toFile(path.join(OUT_IMG, file));
+    await base.clone().resize({ width: w, withoutEnlargement: true }).withIccProfile('srgb').webp({ quality: QUALITY }).toFile(path.join(OUT_IMG, file));
     files.push([file, w]);
   }
   processed++;
-  if (share) await base.clone().resize({ width: 1200, height: 630, fit: 'cover' }).jpeg({ quality: 82 }).toFile(path.join(OUT_IMG, `${name}-share.jpg`));
+  if (share) await base.clone().resize({ width: 1200, height: 630, fit: 'cover' }).withIccProfile('srgb').jpeg({ quality: 82 }).toFile(path.join(OUT_IMG, `${name}-share.jpg`));
   const largest = files[files.length - 1];
   const mid = files.find(([, w]) => w >= 1400) || largest;
   const h = Math.round(largest[1] * h0 / w0);
@@ -154,11 +154,14 @@ ${gal.join('\n')}
 // On the boards
 console.log('On the boards');
 const boards = [], counters = {};
-for (const b of content.onTheBoards || []) {
-  const ps = slug(b.project) || 'project';
+for (const [k, b] of (content.onTheBoards || []).entries()) {
+  const ps = slug(b.project);
   counters[ps] = (counters[ps] || 0) + 1;
-  const alt = b.alt || [b.project, b.caption].filter(Boolean).join(', ') + `, on the boards at ${BRAND}`;
-  const pic = await picture(b.src, `${brandSlug}-on-the-boards-${ps}-${pad(counters[ps])}`, alt, '(max-width:900px) 50vw, 25vw');
+  const file = ps ? `${brandSlug}-on-the-boards-${ps}-${pad(counters[ps])}` : `${brandSlug}-on-the-boards-${pad(k + 1)}`;
+  const alt = b.alt || (b.project
+    ? [b.project, b.caption].filter(Boolean).join(', ') + `, on the boards at ${BRAND}`
+    : `Project in progress on the boards at ${BRAND}, image ${k + 1}`);
+  const pic = await picture(b.src, file, alt, '(max-width:900px) 50vw, 25vw', { lazy: true });
   boards.push(`      <figure class="reveal">${pic.html}</figure>`);
 }
 
