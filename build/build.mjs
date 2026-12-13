@@ -181,6 +181,11 @@ fill('<!--@ON_THE_BOARDS-->', boards.join('\n'));
 fill('<!--@PROJECT_DETAILS-->', details.join('\n\n'));
 fill('<!--@ABOUT_PHOTO-->', about);
 fill('{{OG_IMAGE}}', ogImage ? `${(process.env.URL || '').replace(/\/$/, '')}/${ogImage}` : '');   // link previews need a full address
+// Only the live site (Netlify's "production" context) may appear on Google; previews ask search engines to ignore them.
+if (process.env.CONTEXT !== 'production') {
+  html = html.replace('<head>', '<head>\n<meta name="robots" content="noindex, nofollow">');
+  console.log(`Preview build (${process.env.CONTEXT || 'local'}): search engines told not to index it.`);
+}
 await writeFile(path.join(DIST, 'index.html'), html);
 
 // Anything in /media (e.g. hero.mp4) and /images/site (logos etc.) is published as-is
