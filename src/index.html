@@ -185,6 +185,8 @@
   .ip-grid figure[hidden]{display:none}
   .ip-more{display:flex;justify-content:center;margin-top:clamp(36px,6vh,64px)}
   .ip-more[hidden]{display:none}
+  .ip-more .btn i{display:inline-block;transition:transform .5s var(--ease)}
+  .ip-more.all .btn i{transform:rotate(45deg)}
 
   /* ---------- About ---------- */
   .about{padding:clamp(80px,14vh,160px) var(--inset) clamp(40px,7vh,80px)}
@@ -220,7 +222,6 @@
 
   /* ---------- Tablet & mobile: menu becomes a slide-out ---------- */
   @media (max-width:900px){
-    .hero .yt{left:0;transform-origin:0 50%;transform:translate(-4%,-50%) scale(1.12)}
     /* Phone/tablet layout (same switch point as the hamburger menu) */
     .ip-grid{grid-template-columns:1fr 1fr}
     .p-gallery{grid-template-columns:1fr}
@@ -328,7 +329,7 @@
     <div class="top">
       <div class="label reveal">On the boards</div>
     </div>
-    <!-- Generated from content.json (onTheBoards). The first 9 show; "Show more" appears automatically after that. -->
+    <!-- Generated from content.json (onTheBoards). The first 9 show; "Show more" / "Show less" appears automatically when there are more than 9. -->
     <div class="ip-grid">
 <!--@ON_THE_BOARDS-->
     </div>
@@ -594,14 +595,22 @@
   }), { rootMargin: '-45% 0px -50% 0px' });
   ['#work', '[data-card]', '#in-progress', '#about', '#contact'].forEach(s => $$(s).forEach(el => spy.observe(el)));
 
-  /* ---- In progress: show 9 at a time ---- */
-  const PAGE = 9, ipFigs = $$('.ip-grid figure'), more = $('.ip-more');
+  /* ---- On the boards: show 9, then "Show more" adds 9 at a time; "Show less" tidies back to 9 ---- */
+  const PAGE = 9, ipFigs = $$('.ip-grid figure'), more = $('.ip-more'), moreBtn = $('button', more);
   let shown = PAGE;
   const showIp = () => {
-    ipFigs.forEach((f, i) => f.hidden = i >= shown);
-    more.hidden = ipFigs.length <= shown;
+    ipFigs.forEach((f, i) => { f.hidden = i >= shown; if (!f.hidden) f.classList.add('in'); });
+    const all = shown >= ipFigs.length;
+    more.hidden = ipFigs.length <= PAGE;                      // no button when there are 9 or fewer
+    more.classList.toggle('all', all);
+    moreBtn.firstChild.textContent = all ? 'Show less ' : 'Show more ';
   };
-  $('button', more).addEventListener('click', () => { shown += PAGE; showIp(); });
+  moreBtn.addEventListener('click', () => {
+    if (shown >= ipFigs.length) {                            // Show less: back to 9, keep the grid in view
+      shown = PAGE; showIp();
+      $('#in-progress').scrollIntoView({ behavior: smooth, block: 'start' });
+    } else { shown += PAGE; showIp(); }
+  });
   showIp();
 
   /* ---- Copy a direct link to a project ---- */
