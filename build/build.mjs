@@ -103,13 +103,17 @@ for (const [i, p] of content.projects.entries()) {
       <h2 class="reveal"><span>${esc(p.title)}</span></h2>
     </a>`);
 
-  // Details list: Location, Completion, then any extra rows, then Press (from the press list)
+  // Details list: Location, Completion, then Awards and Press when the project has any.
+  // Every award/press item has a title and an optional link (empty url = plain text).
+  const link = (text, url) => url
+    ? `<a class="ln" href="${esc(url)}" target="_blank" rel="noopener">${esc(text)} ↗</a>` : esc(text);
   const rows = [];
   rows.push(['Location', esc(p.location || 'To confirm')]);
   if (p.completion) rows.push(['Completion', esc(p.completion)]);
-  for (const d of p.details || []) rows.push([esc(d.label), (d.lines || []).map(l => l.url
-    ? `<a class="ln" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.text)} ↗</a>` : esc(l.text)).join('<br>')]);
-  if (p.press?.length) rows.push(['Press', p.press.map(x => `<a class="ln" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.outlet)} ↗</a>`).join('<br>')]);
+  const awards = (p.awards || []).filter(a => a.title);
+  const pressList = (p.press || []).filter(x => x.title || x.outlet);
+  if (awards.length) rows.push(['Awards', awards.map(a => link(a.title, a.url)).join('<br>')]);
+  if (pressList.length) rows.push(['Press', pressList.map(x => link(x.outlet || x.title, x.url)).join('<br>')]);
 
   // Gallery
   const gal = [];
@@ -119,11 +123,17 @@ for (const [i, p] of content.projects.entries()) {
     gal.push(`      <figure class="reveal${pic.wide ? ' wide' : ''}">${pic.html.replace('(max-width:900px) 100vw, 37vw', pic.wide ? '(max-width:900px) 100vw, 75vw' : '(max-width:900px) 100vw, 37vw')}</figure>`);
   }
 
-  const press = p.press?.length ? `
+  // "In the media" list: linked items open the article; unlinked items are plain rows
+  const pressItem = x => {
+    const inner = `<span>${esc(x.title || x.outlet)}</span><span>${esc(x.title ? x.outlet : '')}</span><span>${x.url ? '↗' : ''}</span>`;
+    return x.url ? `        <li><a class="item" href="${esc(x.url)}" target="_blank" rel="noopener">${inner}</a></li>`
+                 : `        <li><div class="item">${inner}</div></li>`;
+  };
+  const press = pressList.length ? `
     <div class="press">
       <span class="label">In the media</span>
       <ul>
-${p.press.map(x => `        <li><a href="${esc(x.url)}" target="_blank" rel="noopener"><span>${esc(x.title)}</span><span>${esc(x.outlet)}</span><span>↗</span></a></li>`).join('\n')}
+${pressList.map(pressItem).join('\n')}
       </ul>
     </div>` : '';
 

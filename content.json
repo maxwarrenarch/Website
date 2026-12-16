@@ -1,5 +1,5 @@
 {
-  "_help": "Edit projects and On the boards here. 'src' is a photo in the images folder. Leave 'alt' empty and it is written for you from the project name, job type and location. On the boards: newest first; 'project' and 'caption' are optional and improve the alt text.",
+  "_help": "Edit projects and On the boards here. 'src' is a photo in the images folder; leave 'alt' empty and it is written for you. Awards and press: each item has a title and an optional link — leave 'url' empty for no link. Empty lists show nothing. On the boards: newest first; 'project' and 'caption' are optional and improve the alt text.",
   "brand": "Max Warren Architect",
   "about": {
     "photo": {
@@ -18,18 +18,14 @@
         "An affordable, space-efficient timber beach house, and home to Max and his family.",
         "An open plan and careful use of natural light make a compact footprint feel generous. Cost-effective materials and sustainable choices keep it honest, and the plan is ready to adapt as the family's needs change."
       ],
-      "details": [
+      "awards": [
         {
-          "label": "Awards",
-          "lines": [
-            {
-              "text": "NZIA Canterbury Architecture Award 2023",
-              "url": "https://www.nzia.co.nz/awards/local/award-detail/10823"
-            },
-            {
-              "text": "Resene Colour Award 2023"
-            }
-          ]
+          "title": "NZIA Canterbury Architecture Award 2023",
+          "url": "https://www.nzia.co.nz/awards/local/award-detail/10823"
+        },
+        {
+          "title": "Resene Colour Award 2023",
+          "url": ""
         }
       ],
       "press": [
@@ -108,29 +104,12 @@
       "slug": "cygnet-street",
       "title": "Cygnet Street",
       "jobType": "New build",
-      "location": "",
+      "location": "North Beach",
       "completion": "2022",
       "text": [
         "A compact four-bedroom, two-level beach house on a 90 m² footprint, for an active young family of five."
       ],
-      "details": [
-        {
-          "label": "Footprint",
-          "lines": [
-            {
-              "text": "90 m²"
-            }
-          ]
-        },
-        {
-          "label": "Bedrooms",
-          "lines": [
-            {
-              "text": "Four, over two levels"
-            }
-          ]
-        }
-      ],
+      "awards": [],
       "press": [],
       "cover": {
         "src": "images/projects/cygnet-street/02.jpg",
