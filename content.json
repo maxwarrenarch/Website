@@ -1,48 +1,15 @@
 {
   "brand": "Max Warren Architect",
-  "about": {
-    "photo": {
-      "src": "/images/about.jpg",
-      "alt": "Max Warren at home"
-    }
-  },
   "projects": [
     {
-      "slug": "sandhill-house",
       "title": "Sandhill House",
+      "slug": "sandhill-house",
       "jobType": "New build",
       "location": "Waikuku Beach",
       "completion": "2020",
       "text": [
         "An affordable, space-efficient timber beach house, and home to Max and his family.",
         "An open plan and careful use of natural light make a compact footprint feel generous. Cost-effective materials and sustainable choices keep it honest, and the plan is ready to adapt as the family's needs change."
-      ],
-      "awards": [
-        {
-          "title": "NZIA Canterbury Architecture Award 2023",
-          "url": "https://www.nzia.co.nz/awards/local/award-detail/10823"
-        },
-        {
-          "title": "Resene Colour Award 2023",
-          "url": ""
-        }
-      ],
-      "press": [
-        {
-          "title": "Epitome of a modern beach house",
-          "outlet": "Stuff",
-          "url": "https://www.stuff.co.nz/life-style/homed/latest/131998142/epitome-of-a-modern-beach-house-catches-eye-of-awards-jury"
-        },
-        {
-          "title": "Move on up",
-          "outlet": "North Canterbury",
-          "url": "https://northcanterbury.co.nz/stories/julia-warren-the-perfect-place/"
-        },
-        {
-          "title": "A home like a holiday",
-          "outlet": "Essence Magazine",
-          "url": "https://essencemagazine.co.nz/stories/home-like-holiday"
-        }
       ],
       "cover": {
         "src": "/images/projects/sandhill-house/cover.jpg",
@@ -97,19 +64,44 @@
           "src": "/images/projects/sandhill-house/12.jpg",
           "alt": ""
         }
+      ],
+      "awards": [
+        {
+          "title": "NZIA Canterbury Architecture Award 2023",
+          "url": "https://www.nzia.co.nz/awards/local/award-detail/10823"
+        },
+        {
+          "title": "Resene Colour Award 2023",
+          "url": ""
+        }
+      ],
+      "press": [
+        {
+          "title": "Epitome of a modern beach house",
+          "outlet": "Stuff",
+          "url": "https://www.stuff.co.nz/life-style/homed/latest/131998142/epitome-of-a-modern-beach-house-catches-eye-of-awards-jury"
+        },
+        {
+          "title": "Move on up",
+          "outlet": "North Canterbury",
+          "url": "https://northcanterbury.co.nz/stories/julia-warren-the-perfect-place/"
+        },
+        {
+          "title": "A home like a holiday",
+          "outlet": "Essence Magazine",
+          "url": "https://essencemagazine.co.nz/stories/home-like-holiday"
+        }
       ]
     },
     {
-      "slug": "cygnet-street",
       "title": "Cygnet Street",
+      "slug": "cygnet-street",
       "jobType": "New build",
       "location": "North Beach",
       "completion": "2022",
       "text": [
-        "A compact four-bedroom, two-level beach house on a 90 m² footprint, for an active young family of five."
+        "A compact four-bedroom, two-level beach house on a 90 m² footprint, for an active young family of five. This is a test. "
       ],
-      "awards": [],
-      "press": [],
       "cover": {
         "src": "/images/projects/cygnet-street/02.jpg",
         "alt": ""
@@ -147,7 +139,9 @@
           "src": "/images/projects/cygnet-street/08.jpg",
           "alt": ""
         }
-      ]
+      ],
+      "awards": [],
+      "press": []
     }
   ],
   "onTheBoards": [
@@ -223,5 +217,11 @@
       "caption": "",
       "alt": ""
     }
-  ]
+  ],
+  "about": {
+    "photo": {
+      "src": "/images/about.jpg",
+      "alt": "Max Warren at home"
+    }
+  }
 }
