@@ -1,0 +1,174 @@
+# Pages CMS setup for Max Warren Architect (https://app.pagescms.org)
+# Edits content.json. Photos go in the images folder; the site build resizes
+# and renames them for SEO, so upload full-quality JPEGs.
+
+media:
+  - name: photos
+    label: Photos
+    input: images
+    output: /images
+    categories: [image]
+    rename: safe
+    maxsize: 25MB
+    # Uploading photos doesn't publish the site (saves Netlify credits).
+    # The site publishes once, when you press Save on the content.
+    commit:
+      templates:
+        create: 'Upload {filename} [skip netlify]'
+        update: 'Replace {filename} [skip netlify]'
+        delete: 'Delete {filename} [skip netlify]'
+        rename: 'Rename {oldFilename} to {newFilename} [skip netlify]'
+
+settings:
+  content:
+    merge: true   # never drop anything the form doesn't show
+  commit:
+    templates:
+      create: 'Website update: create {filename}'
+      update: 'Website update: {filename}'
+      delete: 'Website update: delete {filename}'
+      rename: 'Website update: rename {oldFilename} to {newFilename}'
+
+content:
+  - name: website
+    label: Website content
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: brand
+        label: Practice name
+        type: string
+        hidden: true
+
+      - name: projects
+        label: Projects
+        description: 'Shown in this order. Drag to reorder. **Save** publishes the site (about 1–2 minutes).'
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: title
+            label: Project name
+            type: string
+            required: true
+          - name: slug
+            label: Web address
+            type: string
+            description: 'Optional. Leave empty and it is made from the project name (e.g. sandhill-house). Don''t change it once the project is live — links to it would break.'
+          - name: jobType
+            label: Job type
+            type: string
+            default: New build
+            description: 'e.g. New build, Alteration. Used in photo file names for Google.'
+          - name: location
+            label: Location
+            type: string
+          - name: completion
+            label: Completion
+            type: string
+            description: 'Year, e.g. 2024'
+          - name: text
+            label: Description
+            type: text
+            list: true
+            description: 'One box per paragraph.'
+          - name: cover
+            label: Cover photo
+            type: object
+            description: 'Portrait 5:7 crop. Shows on the projects grid.'
+            fields:
+              - name: src
+                label: Photo
+                type: image
+                options:
+                  path: images/projects
+              - name: alt
+                label: Description for screen readers
+                type: string
+                description: 'Optional. Leave empty and it is written for you.'
+          - name: gallery
+            label: Gallery
+            type: object
+            description: 'Shown in this order. Landscape photos span the full width automatically.'
+            list:
+              collapsible: true
+            fields:
+              - name: src
+                label: Photo
+                type: image
+                options:
+                  path: images/projects
+              - name: alt
+                label: Description for screen readers
+                type: string
+                description: 'Optional.'
+          - name: awards
+            label: Awards
+            type: object
+            description: 'Optional. Leave the link empty to show the award without a link.'
+            list:
+              collapsible: true
+            fields:
+              - name: title
+                label: Award
+                type: string
+              - name: url
+                label: Link
+                type: string
+          - name: press
+            label: In the media
+            type: object
+            description: 'Optional. Leave the link empty to show it without a link.'
+            list:
+              collapsible: true
+            fields:
+              - name: title
+                label: Article title
+                type: string
+              - name: outlet
+                label: Publication
+                type: string
+              - name: url
+                label: Link
+                type: string
+
+      - name: onTheBoards
+        label: On the boards
+        description: 'Newest first. Portrait 5:7 crops. The first 9 show, the rest sit behind "Show more".'
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: src
+            label: Photo
+            type: image
+            options:
+              path: images/on-the-boards
+          - name: project
+            label: Project name
+            type: string
+            description: 'Optional. Not shown on the site; helps Google.'
+          - name: caption
+            label: Caption
+            type: string
+            description: 'Optional. Not shown on the site; helps Google.'
+          - name: alt
+            label: Description for screen readers
+            type: string
+            description: 'Optional.'
+
+      - name: about
+        label: About photo
+        type: object
+        fields:
+          - name: photo
+            label: Photo
+            type: object
+            fields:
+              - name: src
+                label: Photo
+                type: image
+              - name: alt
+                label: Description for screen readers
+                type: string
