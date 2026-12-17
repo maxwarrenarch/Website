@@ -1,9 +1,8 @@
 {
-  "_help": "Edit projects and On the boards here. 'src' is a photo in the images folder; leave 'alt' empty and it is written for you. Awards and press: each item has a title and an optional link — leave 'url' empty for no link. Empty lists show nothing. On the boards: newest first; 'project' and 'caption' are optional and improve the alt text.",
   "brand": "Max Warren Architect",
   "about": {
     "photo": {
-      "src": "images/about.jpg",
+      "src": "/images/about.jpg",
       "alt": "Max Warren at home"
     }
   },
@@ -46,56 +45,56 @@
         }
       ],
       "cover": {
-        "src": "images/projects/sandhill-house/cover.jpg",
+        "src": "/images/projects/sandhill-house/cover.jpg",
         "alt": ""
       },
       "gallery": [
         {
-          "src": "images/projects/sandhill-house/01.jpg",
+          "src": "/images/projects/sandhill-house/01.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/sandhill-house/02.jpg",
+          "src": "/images/projects/sandhill-house/02.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/sandhill-house/03.jpg",
+          "src": "/images/projects/sandhill-house/03.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/sandhill-house/04.jpg",
+          "src": "/images/projects/sandhill-house/04.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/sandhill-house/05.jpg",
+          "src": "/images/projects/sandhill-house/05.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/sandhill-house/06.jpg",
+          "src": "/images/projects/sandhill-house/06.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/sandhill-house/07.jpg",
+          "src": "/images/projects/sandhill-house/07.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/sandhill-house/08.jpg",
+          "src": "/images/projects/sandhill-house/08.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/sandhill-house/09.jpg",
+          "src": "/images/projects/sandhill-house/09.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/sandhill-house/10.jpg",
+          "src": "/images/projects/sandhill-house/10.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/sandhill-house/11.jpg",
+          "src": "/images/projects/sandhill-house/11.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/sandhill-house/12.jpg",
+          "src": "/images/projects/sandhill-house/12.jpg",
           "alt": ""
         }
       ]
@@ -112,40 +111,40 @@
       "awards": [],
       "press": [],
       "cover": {
-        "src": "images/projects/cygnet-street/02.jpg",
+        "src": "/images/projects/cygnet-street/02.jpg",
         "alt": ""
       },
       "gallery": [
         {
-          "src": "images/projects/cygnet-street/01.jpg",
+          "src": "/images/projects/cygnet-street/01.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/cygnet-street/02.jpg",
+          "src": "/images/projects/cygnet-street/02.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/cygnet-street/03.jpg",
+          "src": "/images/projects/cygnet-street/03.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/cygnet-street/04.jpg",
+          "src": "/images/projects/cygnet-street/04.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/cygnet-street/05.jpg",
+          "src": "/images/projects/cygnet-street/05.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/cygnet-street/06.jpg",
+          "src": "/images/projects/cygnet-street/06.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/cygnet-street/07.jpg",
+          "src": "/images/projects/cygnet-street/07.jpg",
           "alt": ""
         },
         {
-          "src": "images/projects/cygnet-street/08.jpg",
+          "src": "/images/projects/cygnet-street/08.jpg",
           "alt": ""
         }
       ]
@@ -153,73 +152,73 @@
   ],
   "onTheBoards": [
     {
-      "src": "images/on-the-boards/01.jpg",
+      "src": "/images/on-the-boards/01.jpg",
       "project": "",
       "caption": "",
       "alt": ""
     },
     {
-      "src": "images/on-the-boards/02.jpg",
+      "src": "/images/on-the-boards/02.jpg",
       "project": "",
       "caption": "",
       "alt": ""
     },
     {
-      "src": "images/on-the-boards/03.jpg",
+      "src": "/images/on-the-boards/03.jpg",
       "project": "",
       "caption": "",
       "alt": ""
     },
     {
-      "src": "images/on-the-boards/04.jpg",
+      "src": "/images/on-the-boards/04.jpg",
       "project": "",
       "caption": "",
       "alt": ""
     },
     {
-      "src": "images/on-the-boards/05.jpg",
+      "src": "/images/on-the-boards/05.jpg",
       "project": "",
       "caption": "",
       "alt": ""
     },
     {
-      "src": "images/on-the-boards/06.jpg",
+      "src": "/images/on-the-boards/06.jpg",
       "project": "",
       "caption": "",
       "alt": ""
     },
     {
-      "src": "images/on-the-boards/07.jpg",
+      "src": "/images/on-the-boards/07.jpg",
       "project": "",
       "caption": "",
       "alt": ""
     },
     {
-      "src": "images/on-the-boards/08.jpg",
+      "src": "/images/on-the-boards/08.jpg",
       "project": "",
       "caption": "",
       "alt": ""
     },
     {
-      "src": "images/on-the-boards/09.jpg",
+      "src": "/images/on-the-boards/09.jpg",
       "project": "",
       "caption": "",
       "alt": ""
     },
     {
-      "src": "images/on-the-boards/10.jpg",
+      "src": "/images/on-the-boards/10.jpg",
       "project": "",
       "caption": "",
       "alt": ""
     },
     {
-      "src": "images/on-the-boards/11.jpg",
+      "src": "/images/on-the-boards/11.jpg",
       "project": "",
       "caption": "",
       "alt": ""
     },
     {
-      "src": "images/on-the-boards/12.jpg",
+      "src": "/images/on-the-boards/12.jpg",
       "project": "",
       "caption": "",
       "alt": ""
