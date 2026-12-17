@@ -1,0 +1,228 @@
+{
+  "_help": "Edit projects and On the boards here. 'src' is a photo in the images folder; leave 'alt' empty and it is written for you. Awards and press: each item has a title and an optional link — leave 'url' empty for no link. Empty lists show nothing. On the boards: newest first; 'project' and 'caption' are optional and improve the alt text.",
+  "brand": "Max Warren Architect",
+  "about": {
+    "photo": {
+      "src": "images/about.jpg",
+      "alt": "Max Warren at home"
+    }
+  },
+  "projects": [
+    {
+      "slug": "sandhill-house",
+      "title": "Sandhill House",
+      "jobType": "New build",
+      "location": "Waikuku Beach",
+      "completion": "2020",
+      "text": [
+        "An affordable, space-efficient timber beach house, and home to Max and his family.",
+        "An open plan and careful use of natural light make a compact footprint feel generous. Cost-effective materials and sustainable choices keep it honest, and the plan is ready to adapt as the family's needs change."
+      ],
+      "awards": [
+        {
+          "title": "NZIA Canterbury Architecture Award 2023",
+          "url": "https://www.nzia.co.nz/awards/local/award-detail/10823"
+        },
+        {
+          "title": "Resene Colour Award 2023",
+          "url": ""
+        }
+      ],
+      "press": [
+        {
+          "title": "Epitome of a modern beach house",
+          "outlet": "Stuff",
+          "url": "https://www.stuff.co.nz/life-style/homed/latest/131998142/epitome-of-a-modern-beach-house-catches-eye-of-awards-jury"
+        },
+        {
+          "title": "Move on up",
+          "outlet": "North Canterbury",
+          "url": "https://northcanterbury.co.nz/stories/julia-warren-the-perfect-place/"
+        },
+        {
+          "title": "A home like a holiday",
+          "outlet": "Essence Magazine",
+          "url": "https://essencemagazine.co.nz/stories/home-like-holiday"
+        }
+      ],
+      "cover": {
+        "src": "images/projects/sandhill-house/cover.jpg",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "src": "images/projects/sandhill-house/01.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/02.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/03.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/04.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/05.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/06.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/07.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/08.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/09.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/10.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/11.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/sandhill-house/12.jpg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "slug": "cygnet-street",
+      "title": "Cygnet Street",
+      "jobType": "New build",
+      "location": "North Beach",
+      "completion": "2022",
+      "text": [
+        "A compact four-bedroom, two-level beach house on a 90 m² footprint, for an active young family of five."
+      ],
+      "awards": [],
+      "press": [],
+      "cover": {
+        "src": "images/projects/cygnet-street/02.jpg",
+        "alt": ""
+      },
+      "gallery": [
+        {
+          "src": "images/projects/cygnet-street/01.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/cygnet-street/02.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/cygnet-street/03.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/cygnet-street/04.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/cygnet-street/05.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/cygnet-street/06.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/cygnet-street/07.jpg",
+          "alt": ""
+        },
+        {
+          "src": "images/projects/cygnet-street/08.jpg",
+          "alt": ""
+        }
+      ]
+    }
+  ],
+  "onTheBoards": [
+    {
+      "src": "images/on-the-boards/01.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/02.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/03.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/04.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/05.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/06.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/07.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/08.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/09.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/10.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/11.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    },
+    {
+      "src": "images/on-the-boards/12.jpg",
+      "project": "",
+      "caption": "",
+      "alt": ""
+    }
+  ]
+}
